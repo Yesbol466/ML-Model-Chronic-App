@@ -1,0 +1,42 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.joblib
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+
+# Virtual environment config
+*.env
+*.local
+
+# macOS files
+.DS_Store
+
+# Logs
+*.log
+
+# Data files (optional – comment out if you want them in repo)
+data/*.csv
+data/*.tsv
+
+# Models
+models/*.joblib
+
+# Windows junk
+Thumbs.db
+desktop.ini
